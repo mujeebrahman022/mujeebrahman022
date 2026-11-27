@@ -6,4 +6,4 @@
 
 - 💞️ I’m looking to collaborate on innovative projects, especially those involving deep learning, NLP, and real-world applications of data science. I'm also keen on contributing to open-source projects that make a difference in the tech community.
 
-- 📫 How to reach me: Feel free to connect with me via email at 9003553994mujee@gmail.com or visit my [GitHub profile](https://github.com/mujeebrahman022/mujeebrahman022).
+- 📫 How to reach me: Feel free to connect with me via email at mujeebu.datascientist@gmail.com or visit my [GitHub profile](https://github.com/mujeebrahman022/mujeebrahman022).
